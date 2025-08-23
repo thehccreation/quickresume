@@ -37,6 +37,7 @@
     padding: 12px 8px;
     border-radius: 15px;
     margin-left: 10px;
+    display: none;
   }
   /* .bg-txt sub{
     font-size: 8px;
@@ -191,4 +192,5 @@
         padding: 1in; /* Add some padding for a clean print margin */
       }
     }
+
 
